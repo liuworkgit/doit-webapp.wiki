@@ -1,3 +1,6 @@
+# Update
+## September 2 2024
+- HTML and CSS redundancy has been fixed. Currently working on task CSS and application testing.
 # Current issues
 ## August 27 2024
 - index-template.html uses too many divs, and the use of ids/classes is overwhelming and confusing. There are too many of them, and there's no consistency to how they're used.
