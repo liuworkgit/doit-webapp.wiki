@@ -1,0 +1,2 @@
+# October 14, 2024
+Currently attempting to create own set of test assertions and methods, since downloading Jest has proven to be a major hassle. I believe the issue lies in my setup of webpack - it's configured for CommonJS, not ECMAscript - but I need to move on with development, and taking the time to implement Jest is not within my interests right now.
